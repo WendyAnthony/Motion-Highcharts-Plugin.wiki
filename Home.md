@@ -1,5 +1,5 @@
 Welcome to the Motion-Highcharts-Plugin wiki!
-https://github.com/larsac07/Motion-Highcharts-Plugin.wiki.git
+https://github.com/larsac07/Motion-Highcharts-Plugin/wiki
 Usage
 
 To start using the plugin, follow these three steps:
